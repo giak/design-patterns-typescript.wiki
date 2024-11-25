@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/giak/design-patterns-typescript/refs/heads/main/src/docs/article/errorHandlers/steampunk.jpg)
+
 # 🛡️ Maîtriser la Gestion des Erreurs en TypeScript : De la Théorie à l'Architecture
 
 ## 🎯 Introduction à la Gestion des Erreurs
